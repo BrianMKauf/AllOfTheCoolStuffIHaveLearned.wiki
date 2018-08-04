@@ -7,3 +7,6 @@
 * To install Java 8 using homebrew, you can use the following commmands:
    * `brew tap caskroom/versions`
    * `brew cask install java8`
+
+# iTerm
+* [iTerm](https://www.iterm2.com/) is a macOs terminal that has many enhanced features over the standard terminal, navigate to the link above and download iTerm

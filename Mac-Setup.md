@@ -5,5 +5,5 @@
 ~~~
     
 * To install Java 8 using homebrew, you can use the following commmands:
-          * `brew tap caskroom/versions`
-          * `brew cask install java8`
+   * `brew tap caskroom/versions`
+   * `brew cask install java8`

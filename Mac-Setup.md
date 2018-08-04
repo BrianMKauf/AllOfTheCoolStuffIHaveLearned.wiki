@@ -9,4 +9,8 @@
    * `brew cask install java8`
 
 # iTerm
-* [iTerm](https://www.iterm2.com/) is a macOs terminal that has many enhanced features over the standard terminal, navigate to the link above and download iTerm
+* [iTerm](https://www.iterm2.com/) is a macOs terminal that has many enhanced features over the standard terminal, navigate to the link above and download and install iTerm
+
+# ShiftIt
+* [ShiftIt](https://github.com/fikovnik/ShiftIt/releases) is an application that allows you to quickly manipulate window position of other applications. Download the zip from releases link above and install it.
+

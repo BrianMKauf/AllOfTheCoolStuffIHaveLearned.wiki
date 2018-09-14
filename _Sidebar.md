@@ -5,3 +5,5 @@
 [[SSH Keys]]
 
 [[Create Alias Terminal]]
+
+[[Vimium for Chrome]]

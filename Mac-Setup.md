@@ -11,6 +11,7 @@
 # iTerm
 * [iTerm](https://www.iterm2.com/) is a macOs terminal that has many enhanced features over the standard terminal, navigate to the link above and download and install iTerm
 
-# ShiftIt
-* [ShiftIt](https://github.com/fikovnik/ShiftIt/releases) is an application that allows you to quickly manipulate window position of other applications. Download the zip from releases link above and install it.
+# Spectacle
+* [Spectacle](https://www.spectacleapp.com/) Move and resize windows with ease
+Window control with simple and customizable keyboard shortcuts. Download the zip from releases link above and install it.
 

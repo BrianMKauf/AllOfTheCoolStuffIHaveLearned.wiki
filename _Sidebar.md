@@ -7,3 +7,5 @@
 [[Create Alias Terminal]]
 
 [[Vimium for Chrome]]
+
+[[Postgres]]

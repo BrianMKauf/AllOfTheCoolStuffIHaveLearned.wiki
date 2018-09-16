@@ -1,9 +1,12 @@
-[[Mac Setup]]
+# Mac
+* [[Mac Setup]]
 
-[[SSH Keys]]
+# Miscellaneous 
+* [[SSH Keys]]
+* [[Create Alias Terminal]]
 
-[[Create Alias Terminal]]
+# Database
+* [[Postgres]]
 
-[[Vimium for Chrome]]
-
-[[Postgres]]
+# OOP
+* [[BigDecimal]]

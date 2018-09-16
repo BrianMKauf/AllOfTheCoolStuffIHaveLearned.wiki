@@ -13,8 +13,8 @@
 
 # Spectacle
 * [Spectacle](https://www.spectacleapp.com/) Move and resize windows with ease
-Window control with simple and customizable keyboard shortcuts. Download the zip from releases link above and install it.
+Window control with simple and customizable keyboard shortcuts. Download the zip from releases link above and install it
 
 # Flycut
-* [Flycut](https://github.com/TermiT/Flycut) Clean and simple clipboard manager for developers.
+* [Flycut](https://github.com/TermiT/Flycut) Clean and simple clipboard manager for developers
 

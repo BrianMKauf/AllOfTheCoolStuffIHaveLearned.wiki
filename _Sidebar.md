@@ -1,15 +1,14 @@
-# Mac
+# All The Things
+
+## Devleloping
 * [[Mac Setup]]
 
-# Miscellaneous 
+## Miscellaneous 
 * [[SSH Keys]]
 * [[Create Alias Terminal]]
 
-# Database
+## Database
 * [[Postgres]]
 
-# OOP
-* [[BigDecimal]]
-
-# Personal Development
-* [[Books And Articles]]
+## Personal Development
+* [[Books & Articles]]

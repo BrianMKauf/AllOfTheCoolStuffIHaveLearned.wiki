@@ -11,4 +11,4 @@
 * [[Postgres]]
 
 ## Personal Development
-* [[Books & Articles]]
+* [[Books and Articles]]

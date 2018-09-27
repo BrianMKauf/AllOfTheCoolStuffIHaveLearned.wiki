@@ -14,7 +14,11 @@ To amend your previous commit (add changes to it instead of creating a new commi
 
 ## initialize a repository
 
-To initialize a repository in a new directory, you can use:
+To initialize a repository in a new directory, ensure you have used the command:
+
+`git init` 
+
+as well as added (`git add .`) and commited (`git commit -m "commit message`). Then you can use:
 
  `git remote add origin <origin-url-from-github>` 
 

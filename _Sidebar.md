@@ -1,7 +1,8 @@
 # All The Things
 
-## Devleloping
+## Developing
 * [[Mac Setup]]
+* [[Git Commands]]
 
 ## Miscellaneous 
 * [[SSH Keys]]

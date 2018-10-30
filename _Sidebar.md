@@ -3,6 +3,7 @@
 ## Developing
 * [[Mac Setup]]
 * [[Git Commands]]
+* [[Unix Commands]]
 
 ## Miscellaneous 
 * [[SSH Keys]]

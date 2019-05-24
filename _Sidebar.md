@@ -6,9 +6,6 @@
 * [[Unix Commands]]
 * [[vi Commands]]
 
-## Languages
-* [[Ruby on Rails]]
-
 ## Database
 * [[Postgres]]
 

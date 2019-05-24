@@ -6,12 +6,15 @@
 * [[Unix Commands]]
 * [[vi Commands]]
 
-## Miscellaneous 
-* [[SSH Keys]]
-* [[Create Alias Terminal]]
+## Languages
+* [[Ruby on Rails]]
 
 ## Database
 * [[Postgres]]
 
 ## Personal Development
 * [[Books and Articles]]
+
+## Miscellaneous 
+* [[SSH Keys]]
+* [[Create Alias Terminal]]

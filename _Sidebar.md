@@ -4,6 +4,7 @@
 * [[Mac Setup]]
 * [[Git Commands]]
 * [[Unix Commands]]
+* [[vi Commands]]
 
 ## Miscellaneous 
 * [[SSH Keys]]

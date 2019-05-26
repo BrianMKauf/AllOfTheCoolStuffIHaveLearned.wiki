@@ -1,7 +1,7 @@
 ## Commands
 
 #### Controller
- * `rails generate controller <ControllerName> <actions...>
+ * `rails generate controller <ControllerName> <actions...>`
      * `rails generate controller StaticPages home help`
  * To undo a controller generation:  `rails destroy  controller StaticPages home help`
 #### Model

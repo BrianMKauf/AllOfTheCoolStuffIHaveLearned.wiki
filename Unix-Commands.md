@@ -21,6 +21,10 @@ unzip zipFile -d destinationDirectory
 ```
 ps aux
 ```
+##### Kill processes
+```
+kill -15 <pid>
+```
 
 
 # Weird Quirks

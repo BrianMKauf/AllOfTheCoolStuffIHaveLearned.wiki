@@ -16,7 +16,11 @@ mv subFolder/* .
 unzip zipFile -d destinationDirectory
 ```
 
-
+# Processes
+##### List processes
+```
+ps aux
+```
 
 
 # Weird Quirks

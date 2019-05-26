@@ -25,6 +25,10 @@ ps aux
 ```
 kill -15 <pid>
 ```
+##### Kill processes with name
+```
+pkill -15 -f spring
+```
 
 
 # Weird Quirks

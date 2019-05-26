@@ -6,3 +6,10 @@
 
 `@variable` - Variables that start with the @ sign are called instance variables 
 
+
+
+## Code
+
+#### Embedded Ruby
+* `<% ... %>` executes the code inside
+* `<%= ... %>` executes it and inserts the result into the template

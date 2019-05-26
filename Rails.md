@@ -11,7 +11,8 @@
  * `rails db:migrate`
  * `rails db:rollback`
  * `rails db:migrate VERSION=0`
-
+#### Tests
+ * `rails test`
 ## Shortcuts
 |Full command |Shortcut |
 |---|---|

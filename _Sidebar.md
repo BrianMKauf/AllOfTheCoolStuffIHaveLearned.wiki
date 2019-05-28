@@ -9,6 +9,7 @@
 ## Languages & Frameworks
 * [[Rails]]
   * [[Ruby]]
+  * [[Interactive Ruby Shell]]
 
 ## Database
 * [[Postgres]]

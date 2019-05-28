@@ -17,6 +17,9 @@
    * `%w[A B C].map { |char| char.downcase }`
    * `%w[A B C].map(&:downcase)`
 
+#### Hashes
+   * `=>` called a hashrocket
+       * `{ "first_name" => "Michael", "last_name" => "Hartl" }`
 #### Embedded Ruby
 * `<% ... %>` executes the code inside
 * `<%= ... %>` executes it and inserts the result into the template

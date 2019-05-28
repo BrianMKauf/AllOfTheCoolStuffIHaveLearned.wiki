@@ -10,6 +10,13 @@
 
 ## Code
 
+`%w[a b c]`                        
+   * %w makes string arrays.
+
+#### Symbol to Proc
+   * `%w[A B C].map { |char| char.downcase }`
+   * `%w[A B C].map(&:downcase)`
+
 #### Embedded Ruby
 * `<% ... %>` executes the code inside
 * `<%= ... %>` executes it and inserts the result into the template

@@ -1,0 +1,1 @@
+If after updating a class/module you want the module to refresh to call the changes from the console, type: `include <Module/Class name>` to reload that module or class.

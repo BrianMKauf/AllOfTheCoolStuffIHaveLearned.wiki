@@ -14,9 +14,9 @@
 #### Tests
  * `rails test`
 #### Helper Modules
-```
-Modules give us a way to package together related methods, which can then be mixed in to Ruby classes using include. When writing ordinary Ruby, you often write modules and include them explicitly yourself, but in the case of a helper module Rails handles the inclusion for us
-```
+
+* Modules give us a way to package together related methods, which can then be mixed in to Ruby classes using include. When writing ordinary Ruby, you often write modules and include them explicitly yourself, but in the case of a helper module Rails handles the inclusion for us
+
 ## Shortcuts
 |Full command |Shortcut |
 |---|---|

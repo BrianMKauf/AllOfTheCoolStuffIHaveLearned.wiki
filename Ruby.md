@@ -11,7 +11,7 @@
 ## Code
 
 `%w[a b c]`                        
-   * %w makes string arrays.
+   * `%w` makes string arrays.
 
 #### Symbol to Proc
    * `%w[A B C].map { |char| char.downcase }`

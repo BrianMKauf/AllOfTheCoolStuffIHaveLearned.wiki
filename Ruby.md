@@ -2,9 +2,16 @@
 
 * Classes are simply a convenient way to organize functions (also called methods), which are defined using the def keyword
 
+* A Ruby object has its methods public by default, but its data is private. So if you need to access the data, for either reading or writing, you need to make it public somehow.
+   * `attr_reader` - read the value, but not change it
+   * `attr_writer` - change the value, but not read it
+   * `attr_accessor` - you can do both
+
 `<` - inherit
 
 `@variable` - Variables that start with the @ sign are called instance variables 
+
+
 
 
 

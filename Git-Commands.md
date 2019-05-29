@@ -27,3 +27,7 @@ where the **origin-url-from-git** is the link you typically clone the repo with.
  `git remote set-url origin <origin-url-from-github>` 
 
 You can check on this URL using `git remote -v` to ensure it was updated. Then you can push (you will probably need to do a push -f as your new folder structure and files do not match the current remotes)
+
+## Trouble Shooting
+* `Git Fatal Remote Origin already exists`
+   * You can either remove the current origin (i.e. `git remote rm origin` then `git remote add origin git@...`) or you can use a different origin name other than remote

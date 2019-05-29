@@ -17,6 +17,9 @@
 
 ## Code
 
+### Structs
+* A convenient way to bundle a number of attributes together, using accessor methods, without having to write an explicit class.
+
 `%w[a b c]`                        
    * `%w` makes string arrays.
 

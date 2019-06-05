@@ -28,6 +28,13 @@ where the **origin-url-from-git** is the link you typically clone the repo with.
 
 You can check on this URL using `git remote -v` to ensure it was updated. Then you can push (you will probably need to do a push -f as your new folder structure and files do not match the current remotes)
 
+## Ignoring Files
+
+* To ignore files or directories, add them to the .gitignore
+   * i.e. `build/`, `filename.extension`, `.extension`
+* If a file has already been committed and you want to add to gitignore
+   * If already pushed to remote, delete file/folder and add to gitignore, then commit
+   * If locally commited or added, follow the steps [here](https://stackoverflow.com/questions/54305626/how-to-gitignore-a-particular-java-file-or-any-folder-or-any-xml-file-in-android)
 ## Trouble Shooting
 * `Git Fatal Remote Origin already exists`
    * You can either remove the current origin (i.e. `git remote rm origin` then `git remote add origin git@...`) or you can use a different origin name other than remote
